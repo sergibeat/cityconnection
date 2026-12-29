@@ -1,0 +1,6 @@
+{
+  "name": "City Connection",
+  "description": "Playable web port of the 1985 arcade classic City Connection: paint every city highway while dodging police cruisers and cats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
